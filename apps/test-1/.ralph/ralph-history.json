@@ -1,0 +1,29 @@
+{
+  "iterations": [
+    {
+      "iteration": 1,
+      "startedAt": "2026-02-22T06:47:48.932Z",
+      "endedAt": "2026-02-22T06:47:50.698Z",
+      "durationMs": 1761,
+      "agent": "opencode",
+      "model": "",
+      "toolsUsed": {},
+      "filesModified": [],
+      "exitCode": 0,
+      "completionDetected": false,
+      "errors": [
+        "ProviderModelNotFoundError: ProviderModelNotFoundError",
+        "\u001b[91m\u001b[1mError: \u001b[0mModel not found: github-copilot/claude-opus-4.6."
+      ]
+    }
+  ],
+  "totalDurationMs": 1761,
+  "struggleIndicators": {
+    "repeatedErrors": {
+      "ProviderModelNotFoundError: ProviderModelNotFoundError": 1,
+      "\u001b[91m\u001b[1mError: \u001b[0mModel not found: github-copilot/claude-opus-4.6.": 1
+    },
+    "noProgressIterations": 1,
+    "shortIterations": 1
+  }
+}
